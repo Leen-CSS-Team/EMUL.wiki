@@ -26,5 +26,5 @@ header导航栏基本可以看作是每一个移动端UI必备的东西，EMUL�
   <header class="header-blue">蓝色样式</header>
   ```
 
-  <font color="red">注意，为了确保显示完整，可以在导航栏标签外添加三个<kbd>br</kbd>标签！</font>
+  注意，为了确保显示完整，可以在导航栏标签外添加三个<kbd>br</kbd>标签！
 
