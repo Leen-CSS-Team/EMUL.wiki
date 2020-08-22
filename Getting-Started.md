@@ -6,7 +6,7 @@
 
 ```html
 <!--主线-->
-<link rel="stylesheet" type="text/css" href="https://leaf2006.gitee.io/emul/css/emul.min.css">
+<link rel="stylesheet" type="text/css" href="https://leaf2006.gitee.io/emul/input/emul.min.css">
 ```
 
 ```html
