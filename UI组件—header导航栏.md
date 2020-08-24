@@ -4,18 +4,7 @@ header导航栏基本可以看作是每一个移动端UI必备的东西，EMUL�
 
 ![](https://ct3fak.coding-pages.com/EMUL-docs-img/2.png)
 
-实现这些可以通过<kbd>div</kbd>标签或者<kbd>header</kbd>标签实现。
-
-- 通过<kbd>div</kbd>标签实现：
-
-```html
-<div class="header-white">白色样式</div>
-```
-
-```html
- <div class="header-blue">蓝色样式</div>
-```
-
+实现这些可以通过<kbd>header</kbd>标签实现。
 - 通过<kbd>header</kbd>标签实现：
 
 ```html
