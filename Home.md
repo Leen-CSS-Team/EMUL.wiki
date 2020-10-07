@@ -30,4 +30,6 @@ EMUL主要有两种版本，一种是EMUL，另一种是EMUL-snapshot，EMUL-sna
 
 - 可儿
 
+- 秋白
+
 说实话，维护这个项目的全是学生（跑）
