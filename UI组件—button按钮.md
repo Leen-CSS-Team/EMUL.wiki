@@ -2,7 +2,7 @@
 
 - #### 小型实心按钮
 
-![](https://ct3fak.coding-pages.com/EMUL-docs-img/4.png)
+![](https://coding-pages-bucket-126277-7922605-6465-394446-1304367309.cos-website.ap-hongkong.myqcloud.com//EMUL-docs-img/4.png)
 
 实现代码如下：
 
@@ -21,7 +21,7 @@
 
 - #### 大型实心按钮
 
-![](https://ct3fak.coding-pages.com/EMUL-docs-img/5.png)
+![](https://coding-pages-bucket-126277-7922605-6465-394446-1304367309.cos-website.ap-hongkong.myqcloud.com/EMUL-docs-img/5.png)
 
 大型实心按钮的实现和小型按钮的实现基本一致，只需要将<kbd>small</kbd>改为<kbd>large</kbd>，如下：
 
@@ -36,7 +36,7 @@
 
 除了实心按钮，我们还有空心按钮
 
-![](https://ct3fak.coding-pages.com/EMUL-docs-img/6.png)
+![](https://coding-pages-bucket-126277-7922605-6465-394446-1304367309.cos-website.ap-hongkong.myqcloud.com/EMUL-docs-img/6.png)
 
 ```html
 <button class="button-red-small-hollow">测试文字</button>
@@ -49,7 +49,7 @@
 
 - #### 大型空心按钮
 
-![](https://ct3fak.coding-pages.com/EMUL-docs-img/7.png)
+![](https://coding-pages-bucket-126277-7922605-6465-394446-1304367309.cos-website.ap-hongkong.myqcloud.com/EMUL-docs-img/7.png)
 
 ```html
 <button class="button-red-large-hollow">测试文字</button>
