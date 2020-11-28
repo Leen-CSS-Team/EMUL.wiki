@@ -1,8 +1,8 @@
 header导航栏基本可以看作是每一个移动端UI必备的东西，EMUL的导航栏主要有两种样式：
 
-![](https://ct3fak.coding-pages.com/EMUL-docs-img/1.png)
+![](https://coding-pages-bucket-126277-7922605-6465-394446-1304367309.cos-website.ap-hongkong.myqcloud.com/EMUL-docs-img/1.png)
 
-![](https://ct3fak.coding-pages.com/EMUL-docs-img/2.png)
+![](https://coding-pages-bucket-126277-7922605-6465-394446-1304367309.cos-website.ap-hongkong.myqcloud.com/EMUL-docs-img/2.png)
 
 实现这些可以通过<kbd>header</kbd>标签实现。
 - 通过<kbd>header</kbd>标签实现：
